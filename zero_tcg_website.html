@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero TCG – Official Website</title>
+  <style>
+    :root {
+      --bg: #0b0f1a;
+      --card: #121833;
+      --accent: #00e5ff;
+      --accent-2: #ff8a00;
+      --text: #e6e9f2;
+      --muted: #9aa3c7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #182055 0%, transparent 40%),
+                  radial-gradient(800px 400px at 90% 10%, #0a6b78 0%, transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 64px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      letter-spacing: 2px;
+      color: var(--accent);
+    }
+
+    header p {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 16px;
+      background: rgba(0,0,0,0.35);
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    section {
+      max-width: 1100px;
+      margin: 64px auto;
+      padding: 0 24px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin-bottom: 8px;
+      color: var(--accent-2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 16px;
+      color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(0,229,255,0.15);
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ZERO TCG</h1>
+    <p>Build your deck. Command Zero. Win the battle.</p>
+    <div class="badge">Mobile & IRL Trading Card Game</div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#how">How to Play</a>
+    <a href="#cards">Cards</a>
+    <a href="#future">Future</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Zero TCG</h2>
+      <p>
+        Zero TCG is an action-packed trading card game designed for ages 8 and up.
+        Players summon powerful Zero units, use energy strategically, and unleash
+        unique abilities to dominate the battlefield.
+      </p>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How to Play</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Energy</h3>
+        <p>Each turn you gain energy. Energy is used to attack or activate abilities.</p>
+      </div>
+      <div class="card">
+        <h3>Attacks</h3>
+        <p>Every Zero card has attacks with different energy costs and damage.</p>
+      </div>
+      <div class="card">
+        <h3>Abilities</h3>
+        <p>Unique abilities can change the battle with effects like healing or control.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cards">
+    <h2>Featured Cards</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Leo 223</h3>
+        <p>Robot Lion • HP 125</p>
+        <p><strong>Lion's Roar</strong> – 45 damage, heal 25 HP</p>
+        <p><strong>Rocket Roar</strong> – 115 damage</p>
+      </div>
+      <div class="card">
+        <h3>Cosmic Sheep Commander</h3>
+        <p>Commander • HP 200</p>
+        <p><strong>Warp</strong> – Steal an opponent card</p>
+        <p><strong>Cosmic Baaah</strong> – 150 damage to all enemies</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="future">
+    <div class="card">
+      <h2>What's Next</h2>
+      <ul>
+        <li>📱 Google Play release</li>
+        <li>🃏 New card packs and elements</li>
+        <li>⚔️ Online multiplayer</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Zero TCG. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
